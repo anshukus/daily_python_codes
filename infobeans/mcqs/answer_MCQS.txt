@@ -1,0 +1,601 @@
+Q1. What will the following code snippet print?
+x = 10
+if x < 5:
+    print("x is less than 5")
+elif x > 15:
+    print("x is greater than 15")
+else:
+    print("x is between 5 and 15")
+
+
+Answer:
+
+c) x is between 5 and 15
+
+Reason:
+x < 5 → False
+x > 15 → False
+So else block executes.
+
+
+
+Q2. How can you execute multiple statements under a single if block in Python?
+Answer:
+
+b) Indent the statements to the same level
+
+Reason:
+
+Python uses indentation to define blocks of code.
+
+
+
+Q3. What will be the output?
+x = 5
+if x < 3:
+    print("x is less than 3")
+elif x == 3:
+    print("x is equal to 3")
+else:
+    print("x is greater than 3")
+Answer:
+
+c) x is greater than 3
+
+Reason:
+5 < 3 → False
+5 == 3 → False
+else executes.
+
+
+
+Q4. What is the primary purpose of the if statement in Python?
+Answer:
+
+a) To execute a block of code based on a condition
+
+Reason:
+
+if checks conditions and executes code conditionally.
+
+
+
+Q5. What is the purpose of the pass statement in Python?
+Answer:
+
+C. To act as a null operation or placeholder
+
+Reason:
+
+pass does nothing but avoids syntax errors.
+
+
+
+Q6. What is the purpose of the if statement in Python?
+Answer:
+
+C) To execute a block of code conditionally
+
+Reason:
+
+The if statement runs code only when the condition is True.
+
+
+
+
+Q7. Which operator is used for equality comparison?
+Answer:
+
+a) ==
+
+Reason:
+
+== compares values.
+
+
+
+
+Q8. Output of code:
+x = 5
+if x > 0:
+    print("Positive")
+else:
+    print("Negative")
+Answer:
+
+A) Positive
+
+Reason:
+
+5 is greater than 0.
+
+
+
+
+Q9. Logical AND operator in Python?
+Answer:
+
+B) and
+
+Reason:
+
+and combines multiple conditions.
+
+
+
+Q10. Purpose of elif?
+Answer:
+
+D) To check additional conditions
+
+Reason:
+
+elif checks another condition if previous condition is False.
+
+
+
+
+Q11. Purpose of else statement?
+Answer:
+
+C) To execute code when if condition is false
+
+Reason:
+
+else runs when all previous conditions fail.
+
+
+
+
+
+Q12. Output of code:
+x = 10
+if x > 5:
+    print("Greater than 5")
+elif x > 8:
+    print("Greater than 8")
+else:
+    print("Less than or equal to 5")
+Answer:
+
+A) Greater than 5
+
+Reason:
+
+First condition becomes True, remaining conditions are skipped.
+
+
+
+
+Q13. Which statement exits loop prematurely?
+Answer:
+
+A) break
+
+Reason:
+
+break terminates loop immediately.
+
+
+
+
+Q14. Purpose of try-except block?
+Answer:
+
+C) To handle exceptions
+
+Reason:
+
+Used for error handling.
+
+
+
+
+
+Q15. Output:
+for i in range(5):
+    if i == 3:
+        continue
+    print(i)
+Answer:
+
+B) 0124
+
+Reason:
+
+continue skips value 3.
+
+
+
+
+Q16. Output:
+for i in range(3):
+    pass
+print("Hello")
+Answer:
+
+C) Hello
+
+Reason:
+
+pass does nothing.
+
+
+
+Q17. Which statement is used when code is required syntactically but no action needed?
+Answer:
+
+D) pass
+
+Reason:
+
+Placeholder statement.
+
+
+
+Q18. What will happen?
+if True:
+    pass
+print("Python")
+Answer:
+
+B) Python
+
+Reason:
+
+pass does nothing, then print executes.
+
+
+
+
+Q19. Which statement is TRUE about pass?
+Answer:
+
+C) It performs no operation
+
+Reason:
+
+pass is a null statement.
+
+
+
+
+Q20. Fill in the blank:
+
+The pass statement is a ______ statement.
+
+Answer:
+
+B) null
+
+Reason:
+
+It performs no operation.
+
+
+
+2. Operators and Precedence MCQ
+
+
+
+
+Q1. Output of 5 + 2 * 3
+Answer:
+
+B) 11
+
+Reason:
+
+Multiplication has higher precedence.
+
+5+2×3=11
+
+
+
+
+Q2. Exponentiation operator?
+Answer:
+
+C) **
+
+Reason:
+
+** is used for power.
+
+
+
+Q3. Operator giving remainder?
+Answer:
+
+B) %
+
+Reason:
+
+Modulo operator gives remainder.
+
+
+
+
+Q4. Result of 10 // 3
+Answer:
+
+B) 3
+
+Reason:
+
+Floor division removes decimal part.
+
+
+
+
+Q5. Logical AND operator?
+Answer:
+
+B) and
+
+Reason:
+
+Used to combine conditions.
+
+
+
+
+Q6. Highest precedence?
+Answer:
+
+C) ()
+
+Reason:
+
+Parentheses execute first.
+
+
+
+Q7. Output of 2 ** 3
+Answer:
+
+B) 8
+
+Reason:
+
+2 raised to power 3 = 8.
+
+2
+3
+=8
+
+
+
+
+Q8. Which operator compares values?
+Answer:
+
+C) Comparison
+
+Reason:
+
+Comparison operators compare values.
+
+
+
+
+Q9. Output of 8 % 3
+Answer:
+
+B) 1
+
+Reason:
+
+8 divided by 3 gives remainder 1.
+
+
+
+
+Q10. Logical OR keyword?
+Answer:
+
+B) or
+
+Reason:
+
+or checks multiple conditions.
+
+
+
+
+Q11. Output of 5 > 3
+Answer:
+
+A) True
+
+Reason:
+
+5 is greater than 3.
+
+
+
+Q12. Identity operator?
+Answer:
+
+C) is
+
+Reason:
+
+Checks memory identity.
+
+
+
+
+Q13. Result of 4 + 6 / 2
+Answer:
+
+B) 7
+
+Reason:
+
+Division first → 6/2 = 3 then 4+3 = 7.
+
+
+
+
+Q14. Multiplication operator?
+Answer:
+
+B) *
+
+Reason:
+
+* multiplies numbers.
+
+Q15. Output of not True
+Answer:
+
+B) False
+
+Reason:
+
+not reverses boolean value.
+
+Q16. Membership operator?
+Answer:
+
+A) in
+
+Reason:
+
+Checks membership in collection.
+
+Q17. Output of 3 * 2 + 1
+Answer:
+
+B) 7
+
+Reason:
+
+Multiplication first → 6+1.
+
+Q18. Which operator evaluated last?
+Answer:
+
+D) or
+
+Reason:
+
+or has lower precedence.
+
+Q19. Result of (5 + 3) * 2
+Answer:
+
+B) 16
+
+Reason:
+
+Parentheses first.
+
+Q20. Assignment operator?
+Answer:
+
+C) =
+
+Reason:
+
+Used to assign value.
+
+3. Python Internal Working MCQ
+
+Q1. Python is mainly an ______ language.
+Answer:
+
+B) Interpreted
+
+Reason:
+
+Python runs using interpreter and PVM.
+
+Q2. Which program converts Python code into bytecode?
+Answer:
+
+B) Compiler
+
+Reason:
+
+Compiler converts source code into bytecode.
+
+Q3. Python source code is first converted into:
+Answer:
+
+C) Bytecode
+
+Reason:
+
+Python internally creates bytecode.
+
+Q4. Bytecode is stored in:
+Answer:
+
+C) .pyc files
+
+Reason:
+
+Compiled Python files use .pyc.
+
+Q5. Which component executes bytecode?
+Answer:
+
+B) PVM
+
+Reason:
+
+Python Virtual Machine executes bytecode.
+
+Q6. PVM stands for:
+Answer:
+
+C) Python Virtual Machine
+
+Reason:
+
+PVM executes Python bytecode.
+
+Q7. Correct flow of execution?
+Answer:
+
+B) Source Code → Bytecode → PVM
+
+Reason:
+
+Python first compiles then executes.
+
+Q8. Source code file extension?
+Answer:
+
+A) .py
+
+Reason:
+
+Python source files use .py.
+
+Q9. Why is Python platform independent?
+Answer:
+
+B) Bytecode can run on any system with PVM
+
+Reason:
+
+PVM works across systems.
+
+Q10. Which creates bytecode?
+Answer:
+
+C) Python Compiler
+
+Reason:
+
+Compiler converts source into bytecode.
+
+
+
+
+
+
+
